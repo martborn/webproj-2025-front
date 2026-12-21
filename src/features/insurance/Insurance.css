@@ -1,0 +1,231 @@
+/* InsurancePages.css
+   Scoped styles for:
+   - InsuranceBuyPage
+   - InsuranceListPage
+
+   Uses a dedicated wrapper (.ins-page) so it won't override other pages.
+*/
+
+/* ========= Page shell ========= */
+.ins-page{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+    font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* ========= Surface / card ========= */
+.ins-page .ins-card{
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Headings */
+.ins-page h1{
+    margin: 0 0 16px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #111827;
+    letter-spacing: -0.01em;
+}
+
+.ins-page h2{
+    margin: 0 0 16px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* ========= Shared helpers ========= */
+.ins-page .muted{
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.ins-page .ins-success{
+    color: #15803d;
+    font-weight: 600;
+}
+
+.ins-page .ins-error{
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+/* ========= Inputs / selects ========= */
+.ins-page .ins-form{
+    gap: 14px;
+}
+
+.ins-page .ins-input{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ffffff 0%, #fbfdff 100%);
+    font-size: 14px;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.ins-page .ins-input::placeholder{
+    color: #9ca3af;
+}
+
+.ins-page .ins-input:focus{
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.18);
+}
+
+/* Label hint text (replaces inline fontSize: 12) */
+.ins-page .ins-hint{
+    font-size: 12px;
+}
+
+/* Rows / controls */
+.ins-page .ins-row{
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: end;
+}
+
+.ins-page .ins-field{
+    min-width: 220px;
+}
+
+/* ========= Buttons ========= */
+.ins-page .ins-primary{
+    border: none;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.22);
+    transition: all 0.3s ease;
+}
+
+.ins-page .ins-primary:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 15px 28px rgba(102, 126, 234, 0.28);
+}
+
+.ins-page .ins-primary:disabled{
+    opacity: 0.7;
+    transform: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    cursor: not-allowed;
+}
+
+/* Neutral button for secondary actions (e.g., Cancel, Refresh) */
+.ins-page .ins-secondary{
+    background: #f9fafb;
+    color: #4f46e5;
+    border: 1px solid #e5e7eb;
+    font-weight: 700;
+    padding: 10px 14px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.ins-page .ins-secondary:hover{
+    background: #ffffff;
+    border-color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+/* Optional “danger-ish” button for cancellation */
+.ins-page .ins-danger{
+    background: #fff1f2;
+    color: #b91c1c;
+    border: 1px solid #fecdd3;
+    font-weight: 700;
+    padding: 10px 14px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.ins-page .ins-danger:hover{
+    background: #ffe4e6;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+}
+
+.ins-page .ins-danger:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ========= Reusable “item card” (policy rows, preview blocks) ========= */
+.ins-page .ins-item{
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ins-page .ins-item:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.10);
+    border-color: #c7d2fe;
+}
+
+/* List reset for <ul className="stack"> */
+.ins-page ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ========= Buy page: premium preview ========= */
+.ins-page .ins-preview{
+    max-width: 360px;
+}
+
+.ins-page .ins-preview strong{
+    font-size: 20px;
+    color: #111827;
+}
+
+.ins-page .ins-preview-note{
+    font-size: 12px;
+}
+
+/* ========= List page: policy layout ========= */
+.ins-page .ins-policy-header{
+    justify-content: space-between;
+}
+
+.ins-page .ins-policy-meta{
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+}
+
+.ins-page .ins-policy-actions{
+    justify-content: end;
+    margin-top: 8px;
+    gap: 8px;
+}
+
+/* ========= Responsive ========= */
+@media (max-width: 480px){
+    .ins-page{
+        padding: 16px;
+    }
+    .ins-page h1{
+        font-size: 24px;
+    }
+    .ins-page .ins-card{
+        padding: 16px;
+    }
+}
